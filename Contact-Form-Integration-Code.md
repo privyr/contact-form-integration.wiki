@@ -1,5 +1,5 @@
 ```<!-- --- Privyr Contact Form Integration ---  -->
-<script src="https://ei.privyr.com/pvyr-cf.min.js"></script>
+<script src="https://ei.privyr.com/v2/pvyr-cf.min.js"></script>
 <script>
 window['_pvyr_cf_code'] = '<Enter license code here>';
 window['_pvyr_cf_id'] = '<Enter form id here>';
@@ -12,3 +12,13 @@ window['_pvyr_host'] = 'privyr.com';
 })(window, document);
 </script>
 <!-- --- End Privyr Contact Form Integration ----->```
+
+
+Parameters:
+1. `_pvyr_cf_code`: user_profile_code in UserProfile table
+2. `_pvyr_cf_id`: Form id that need to be integrated
+3. `_pvyr_cf_name`: Form name that needs to be integrated
+4. `_pvyr_cf_ele`: Form element(html element)
+5. `_pvyr_cf_all_forms`: Boolean, true if all forms need to be integrated
+
+add only one of 2, 3, 4, 5  
