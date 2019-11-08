@@ -1,4 +1,4 @@
-## Code that needs to be added
+## Code for Generic Forms
 ``` javascript
 <!-- --- Privyr Contact Form Integration ---  -->
 <script src="https://ei.privyr.com/v2/pvyr-cf.min.js"></script>
